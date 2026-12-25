@@ -1,6 +1,6 @@
 {
   "versionCode": 32,
   "versionName": "3.5",
-  "url": "https://aka.doubaocdn.com/s/0VlCXhkWgR",
+  "url": "https://aka.doubaocdn.com/s/0VlCXHkwgR",
   "note": "新增「跳过开屏广告」，开关在规则页最下面，首次使用要授权一次无障碍权限：应用刚打开的前几秒自动点掉「跳过」「关闭广告」，最多点 3 次、不会在正文里乱点；可以按应用单独设延时候和关键词，也能像域名规则一样添加、开关、更新、删除订阅源；顺带修了「刚进软件先闪一下未启动、一秒后才变已保护」的闪烁"
 }
