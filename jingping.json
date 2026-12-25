@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "1.8",
-  "url": "https://aka.doubaocdn.com/s/fuE4oHTUwl",
-  "note": "修复了一些已知问题"
+  "versionCode": 16,
+  "versionName": "1.9",
+  "url": "https://aka.doubaocdn.com/s/TbK99Yb57z",
+  "note": "修好了关不掉的防护：以前关了之后系统把服务拉起来会自己又连上，现在只要不是用户主动开就彻底停下、通知栏一并发掉，关完还会告诉你是关成功了；检查更新加了多个镜像源，连不上时显示上次查到的版本而不是报错；电池无限制改成同时核对系统两处白名单，状态不会再乱跳，入口找不到时自动退到应用信息页"
 }
