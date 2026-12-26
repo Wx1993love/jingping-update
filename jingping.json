@@ -1,8 +1,8 @@
 {
-  "versionCode": 35,
-  "versionName": "3.8",
-  "url": "https://aka.doubaocdn.com/s/a1vkbXzBzP",
-  "note": "针对抖音评论区个别图片加载不出来做了三处修复：以前缓存里的 DNS 应答回给系统时 TTL 一直按原始值算，CDN 换了地址系统还去连旧 IP，现在按真实剩余时间递减；上游 DNS 超时从 0.8 秒放宽到 1.2 秒，并且每次查询轮换先问哪一台，减少手机网络下偶发解析失败导致的图片空白；图片和视频的内容 CDN（douyinpic、byteimg、pstatp、douyinstatic、bytednsdoc、hdslb、douyinvod）父域永久放行，订阅源怎么更新都不会再把这类域名拦成空白",
+  "versionCode": 36,
+  "versionName": "3.9",
+  "url": "https://aka.doubaocdn.com/s/Ln1MdUCf3F",
+  "note": "找到评论区图片不出的真因了：字节的 is.snssdk.com、i.snssdk.com（设备注册/配置下发）被规则当成广告拦了，抖音拿不到图片配置就只剩白框，现在这两个域名永久放行，不用再把抖音整个应用加进放行；微信的 dns.weixin.qq.com.cn、aedns.weixin.qq.com 也一并放行（跟广告无关，拦了只会让微信图片变慢）；DNS 处理线程从 6 个加到 12 个、并发上限到 192，像抖音这种一次挂十几张图的场景不会再把后面的查询堵到超时；靠设备注册吃流量的真广告域名（pangolin、pglstatp、mon/ads 那些）照旧拦着",
   "size": 197533,
-  "md5": "ffaaf37a061fe67be4b3b1a2fe8e5825"
+  "md5": "fd1dbf76a895af1557ab36c4a567396c"
 }
