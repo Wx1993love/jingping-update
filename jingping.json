@@ -1,8 +1,8 @@
 {
-  "versionCode": 41,
-  "versionName": "4.4",
-  "url": "https://aka.doubaocdn.com/s/Gx5TixBjBY",
-  "note": "「应用放行」回到原来的样子：系统原生的勾选列表、一行一个应用、带分割线和勾选框，只是在列表上方多了一个搜索框，输应用名或包名就能筛，换搜索词勾选也不会丢；键盘弹出来时对话框会自动缩，内容区能滑，不会把按钮顶出去",
+  "versionCode": 42,
+  "versionName": "4.5",
+  "url": "https://aka.doubaocdn.com/s/jhNJ4V4fJw",
+  "note": "修好了上一版「应用放行」弹窗里搜不到东西、下面一个应用也不列的问题（列表没接上数据）；现在打开就是全部应用、系统原生勾选行，上方搜索框实时筛选",
   "size": 99150,
-  "md5": "e2caed1002b4124788348d8d20076369"
+  "md5": "4eb0797e3788e3de71fd1f68380d2df0"
 }
