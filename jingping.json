@@ -1,8 +1,8 @@
 {
-  "versionCode": 40,
-  "versionName": "4.3",
-  "url": "https://aka.doubaocdn.com/s/BzmLovAtUC",
-  "note": "关于软件的入口改回 QQ：名字叫「加作者QQ」，点一下直接拉开 QQ 的好友资料卡，点「加好友」就是验证页（没装 QQ 会用浏览器打开 wpa.qq.com 加好友页）；微信二维码弹窗整个去掉了，包里那张码图也清掉，安装包还是 97KB",
+  "versionCode": 41,
+  "versionName": "4.4",
+  "url": "https://aka.doubaocdn.com/s/Gx5TixBjBY",
+  "note": "「应用放行」回到原来的样子：系统原生的勾选列表、一行一个应用、带分割线和勾选框，只是在列表上方多了一个搜索框，输应用名或包名就能筛，换搜索词勾选也不会丢；键盘弹出来时对话框会自动缩，内容区能滑，不会把按钮顶出去",
   "size": 99150,
-  "md5": "8e651485f2501c7d69ce7a7522d661d6"
+  "md5": "e2caed1002b4124788348d8d20076369"
 }
