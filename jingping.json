@@ -1,8 +1,8 @@
 {
-  "versionCode": 43,
-  "versionName": "4.6",
-  "url": "https://aka.doubaocdn.com/s/B1dervCzxM",
-  "note": "「应用放行」列表会按勾选状态重排：勾上了就自动聚到最上面，后来勾的依次往下排；取消勾选立刻回到原来的字母位置，搜索时也同样按这个规则排序",
-  "size": 99150,
-  "md5": "ea376137cebd760cfd710bcd7777997d"
+  "versionCode": 44,
+  "versionName": "4.7",
+  "url": "https://aka.doubaocdn.com/s/UeYLpupoWk",
+  "note": "新增卡密激活：首次打开需输入周卡/月卡才能使用，首页盾牌下显示剩余天数与到期时间，点它可查看或续卡；激活弹窗内「加作者QQ」可直接找作者要卡密；还在有效期内换新卡会自动累加天数；之前所有版本一并下线，以本版为唯一正式版",
+  "size": 152398,
+  "md5": "a2cf9e515ffa19756f88e49dc671c419"
 }
