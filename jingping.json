@@ -1,8 +1,8 @@
 {
-  "versionCode": 36,
-  "versionName": "3.9",
-  "url": "https://aka.doubaocdn.com/s/Ln1MdUCf3F",
-  "note": "找到评论区图片不出的真因了：字节的 is.snssdk.com、i.snssdk.com（设备注册/配置下发）被规则当成广告拦了，抖音拿不到图片配置就只剩白框，现在这两个域名永久放行，不用再把抖音整个应用加进放行；微信的 dns.weixin.qq.com.cn、aedns.weixin.qq.com 也一并放行（跟广告无关，拦了只会让微信图片变慢）；DNS 处理线程从 6 个加到 12 个、并发上限到 192，像抖音这种一次挂十几张图的场景不会再把后面的查询堵到超时；靠设备注册吃流量的真广告域名（pangolin、pglstatp、mon/ads 那些）照旧拦着",
-  "size": 197533,
-  "md5": "fd1dbf76a895af1557ab36c4a567396c"
+  "versionCode": 37,
+  "versionName": "4.0",
+  "url": "https://aka.doubaocdn.com/s/PHTWxXol4U",
+  "note": "「关于软件」里新增「加作者QQ好友」，点一下直接跳到 QQ 的添加好友页（505344219），填验证消息就能加，不用自己拄 QQ 号；没装 QQ 时会自动改用浏览器打开加好友页；其余功能不变",
+  "size": 480234,
+  "md5": "b577559c61f7d7a1cd932938e8735e66"
 }
